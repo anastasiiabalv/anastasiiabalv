@@ -13,7 +13,7 @@ I'm also a motion & digital designer (After Effects, Figma) — which is why my 
 
 <br>
 
-[![Ana Balieieva — stack: front-end, back-end, trading, infra, design](stack-wide.png)](https://dev.anastasiiabalv.com/?utm_source=github)
+[![Ana Balieieva — stack: front-end, back-end, trading, infra, design](stack-wide-v2.png)](https://dev.anastasiiabalv.com/?utm_source=github)
 
 <br>
 
